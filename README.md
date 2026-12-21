@@ -403,7 +403,3 @@ footer span{color:var(--blue)}
 
 <footer>&copy; 2024 <strong>Nini boutique</strong> <span>•</span> Tous droits réservés.</footer>
 
-<!-- BOT -->
-<button class="bot-fab" id="botFab" aria-label="Ouvrir l'assistant">
-  <i class="fa-solid fa-robot"></i>
-  <span class="ping
